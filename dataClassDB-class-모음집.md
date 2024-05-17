@@ -3,6 +3,7 @@ getter - readField()  <br>
 setter - updateField(type field)
 
 ## UserDB class
+얘는 생성할 때 id 넣어줘야 함!
 ### filed
 ```
 private String id 
@@ -38,6 +39,7 @@ public void updatePw(String adminId)
 ```
 
 ## IssueDB class
+얘는 생성자에서 id 빠질 예정 (field에는 존재 but id는 db에서 auto increase로 다룰거임)
 * 생성자 사용법(assignee랑 fixer 없을 경우 해당 부분만 지우면 됨)
 ```
 IssueDB a = new IssueDB.Builder(id, title, description, reporter, type, priority, status, date).assignee(assignee).fixer(fixer).build();
@@ -118,6 +120,7 @@ public void updateAuth(String auth)
 ```
 
 ## CommentDB class
+얘는 생성자에서 id 빠질 예정 (field에는 존재 but id는 db에서 auto increase로 다룰거임)
 ### field
 ```
 private int id; 
