@@ -131,7 +131,7 @@ Program and Issue Replation table
 > | Column | Attribute | element |
 > | -------   |  ------- |  --------- |
 > | `ID`   | VARCHAR(45)   |  primary key = True    |
-> | `pw` | VARCHAR(100)  | nullable = false |
+> | `password` | VARCHAR(100)  | nullable = false |
 
 ---
 #### Authority
