@@ -1,5 +1,6 @@
 ## DB Table detail
-java convetion을 지킴
+java convetion을 지킴 <br>
+**_id 의 경우, id 만 나오면 소문자로 id 로 작성하고, commentID 혹은 prjectID 와 같이 앞에 수식어가 붙으면 ID는 대문자로 적음_**
 #### Project
 
 > | Column | Attribute | element |
