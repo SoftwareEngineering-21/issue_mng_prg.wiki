@@ -1,11 +1,11 @@
 ## DB Table detail
 java convetion을 지킴 <br>
-**_id 의 경우, id 만 나오면 소문자로 id 로 작성하고, commentID 혹은 prjectID 와 같이 앞에 수식어가 붙으면 ID는 대문자로 적음_**
+**_id 는 전부 ID 로 작성_**
 #### Project
 
 > | Column | Attribute | element |
 > | -------   |  ------- |  --------- |
-> | `id`   | INT    |  primary key = True    |
+> | `ID`   | INT    |  primary key = True    |
 > | `title` | VARCHAR(100)  | nullable = False |
 > | `description` | TEXT  | nullable = False |
 > | `adminID` | VARCHAR(45)  | nullable = False, Foreign Key from user ID |
@@ -15,7 +15,7 @@ java convetion을 지킴 <br>
 
 > | Column | Attribute | element |
 > | -------   |  ------- |  --------- |
-> | `id`   | INT    |  primary key = True    |
+> | `ID`   | INT    |  primary key = True    |
 > | `title` | VARCHAR(100)  | nullable = False  |
 > | `description` | TEXT  | nullable = False  |
 > | `reporter` | VARCHAR(45)  | nullable = False, Foreign Key from user |
@@ -130,7 +130,7 @@ Program and Issue Replation table
 
 > | Column | Attribute | element |
 > | -------   |  ------- |  --------- |
-> | `id`   | VARCHAR(45)   |  primary key = True    |
+> | `ID`   | VARCHAR(45)   |  primary key = True    |
 > | `pw` | VARCHAR(100)  | nullable = false |
 
 ---
@@ -138,7 +138,7 @@ Program and Issue Replation table
 
 > | Column | Attribute | element |
 > | -------   |  ------- |  --------- |
-> | `id`      | int      | Primary Key |
+> | `ID`      | int      | Primary Key |
 > | `userID`   | VARCHAR(45)   |  nullable = False, Foreign Key from user|
 > | `projectID` | INT |  nullable = false, Foreign Key from project|
 > | `auth` | INT | (multi) primary key = True, nullable = false |
@@ -172,7 +172,7 @@ Program and Issue Replation table
 
 > | Column | Attribute | element |
 > | -------   |  ------- |  --------- |
-> | `id`   |INT  | primary key = True    |
+> | `ID`   |INT  | primary key = True    |
 > | `text` | TEXT | nullable = false |
 > | `reporter` | VARCHAR(45) | nullable = false, Foreign Key from user |
 > | `date` | TIMESTAMP | nullable = false |
@@ -183,6 +183,6 @@ Issue and Comment relation
 
 > | Column | Attribute | element |
 > | -------   |  ------- |  --------- |
-> | `id`        | INT    | primary key = True |
+> | `ID`        | INT    | primary key = True |
 > | `issueID`   | INT    |  Foreign Key from issue  |
 > | `commentID` | INT  | Foreign Key from Comment |
