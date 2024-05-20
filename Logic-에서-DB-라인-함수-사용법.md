@@ -11,7 +11,7 @@ public void updateProjectService(int ID, String title, String description)
 public void deleteProjectService(User user)
 ```
 
-## ProjectDBService.java
+## UserDBService.java
 UserDBService 객체를 생성한다.
 
 +) user로 받고 user로 돌려주는거 논의하고 고치기
