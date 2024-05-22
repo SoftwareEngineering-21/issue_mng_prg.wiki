@@ -24,7 +24,7 @@ java convetion을 지킴 <br>
 > | `type` | INT  | nullable = False |
 > | `priority` | INT  | nullable = False |
 > | `status` | INT  | nullable = False |
-> | `date` | TIMESTAMP  | nullable = False |
+> | `createdAt` | TIMESTAMP  | nullable = False |
 
 <details>
 <summary>detail of <b> type, priority, status</b> </summary>
@@ -122,6 +122,7 @@ Program and Issue Replation table
 
 > | Column | Attribute | element |
 > | -------   |  ------- |  --------- |
+> | `ID`   | INT    |  primary key = True    |
 > | `projectID`   | INT    |  (multi) primary key = True, Foreign Key from ProjectDB  |
 > | `issueID` | INT  | (multi) primary key = True, Foreign Key from issue|
 
