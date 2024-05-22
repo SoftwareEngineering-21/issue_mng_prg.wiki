@@ -1,37 +1,32 @@
 ## 규칙
 java annotation 사용
 (@getter, @setter)
+기본적으로 user 제외 ID 는 생성자에서 제외됨
 
 ## UserDB class
 얘는 생성할 때 id 넣어줘야 함!
 ### filed
 ```
-private String id 
+private String ID
 private String pw
 ```
 
 ## ProjectDB class
 ### field
 ```
-private int id
+private int ID
 private String title
 private String description 
-private String adminId
+private String adminID
 ```
 
 
 ## IssueDB class
-얘는 생성자에서 id 빠질 예정 (field에는 존재 but id는 db에서 auto increase로 다룰거임)
-* 생성자 사용법(id, fixer 초기생성 없음, assignee는 선택적 생성 가능)
-* 생성자 수정됨 (20240517)
-```
-IssueDB a = new IssueDB(title, description, reporter, assignee, type, priority, status, date);
-or
-IssueDB a = new IssueDB(title, description, reporter, type, priority, status, date);
-```
+* 생성자 사용법(assignee fixer null로 던지기 - nullable 이라 ㄱㅊ)
+
 ### field
 ```
-private int id; 
+private int ID; 
 private String title; 
 private String description; 
 private String reporter; 
@@ -40,21 +35,23 @@ private String fixer;
 private int type; 
 private int priority; 
 private int status; 
-private String date; 
+private Timestamp createdAt; 
 ```
 
 ## PIRelationDB class
 ### field
 ```
-private int projectId 
-private int issueId 
+private int ID
+private int projectIDFK
+private int issueIDFK
 ```
 
 ## AuthorityDB class
 ### field
 ```
-private String userId; 
-private int projectId; 
+private int ID;
+private String userID; 
+private int projectID; 
 private int auth;
 ```
 
@@ -62,15 +59,16 @@ private int auth;
 얘는 생성자에서 id 빠질 예정 (field에는 존재 but id는 db에서 auto increase로 다룰거임)
 ### field
 ```
-private int id; 
+private int ID; 
 private String text; 
-private String reporter; 
-private String date; 
+private String reporterCOmment; 
+private Timestamp createdAt; 
 ```
 
 ## ICRelationDB class
 ### field
 ```
-private int issueId; 
-private int commentId; 
+private int ID;
+private int issueID; 
+private int commentID; 
 ```
