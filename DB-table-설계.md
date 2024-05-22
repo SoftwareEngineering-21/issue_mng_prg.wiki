@@ -123,8 +123,8 @@ Program and Issue Replation table
 > | Column | Attribute | element |
 > | -------   |  ------- |  --------- |
 > | `ID`   | INT    |  primary key = True    |
-> | `projectID`   | INT    |  (multi) primary key = True, Foreign Key from ProjectDB  |
-> | `issueID` | INT  | (multi) primary key = True, Foreign Key from issue|
+> | `projectIDfk`   | INT    |  (multi) primary key = True, Foreign Key from ProjectDB  |
+> | `issueIDfk` | INT  | (multi) primary key = True, Foreign Key from issue|
 
 ---
 #### User
@@ -175,7 +175,7 @@ Program and Issue Replation table
 > | -------   |  ------- |  --------- |
 > | `ID`   |INT  | primary key = True    |
 > | `text` | TEXT | nullable = false |
-> | `reporter` | VARCHAR(45) | nullable = false, Foreign Key from user |
+> | `reporterComment` | VARCHAR(45) | nullable = false, Foreign Key from user |
 > | `date` | TIMESTAMP | nullable = false |
 
 ---
