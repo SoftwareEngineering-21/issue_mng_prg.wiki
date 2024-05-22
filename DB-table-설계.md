@@ -123,8 +123,8 @@ Program and Issue Replation table
 > | Column | Attribute | element |
 > | -------   |  ------- |  --------- |
 > | `ID`   | INT    |  primary key = True    |
-> | `projectIDfk`   | INT    |  (multi) primary key = True, Foreign Key from ProjectDB  |
-> | `issueIDfk` | INT  | (multi) primary key = True, Foreign Key from issue|
+> | `projectIDFK`   | INT    |  (multi) primary key = True, Foreign Key from ProjectDB  |
+> | `issueIDFK` | INT  | (multi) primary key = True, Foreign Key from issue|
 
 ---
 #### User
