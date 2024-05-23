@@ -176,7 +176,7 @@ Program and Issue Replation table
 > | `ID`   |INT  | primary key = True    |
 > | `text` | TEXT | nullable = false |
 > | `reporterComment` | VARCHAR(45) | nullable = false, Foreign Key from user |
-> | `date` | TIMESTAMP | nullable = false |
+> | `createdAt` | TIMESTAMP | nullable = false |
 
 ---
 #### ICRelation
