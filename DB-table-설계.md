@@ -1,4 +1,4 @@
-## DB Table detail
+## DB Table detailhttps://github.com/SoftwareEngineering-21/issue_mng_prg/wiki/_new
 java convetion을 지킴 <br>
 **_id 는 전부 ID 로 작성_**
 #### Project
@@ -8,7 +8,7 @@ java convetion을 지킴 <br>
 > | `ID`   | INT    |  primary key = True    |
 > | `title` | VARCHAR(100)  | nullable = False |
 > | `description` | TEXT  | nullable = False |
-> | `adminID` | VARCHAR(45)  | nullable = False, Foreign Key from user ID |
+> | `adminID` | VARCHAR(45)  | nullable = False, Foreign Key from UserDB  |
 
 ---
 #### Issue
@@ -18,9 +18,9 @@ java convetion을 지킴 <br>
 > | `ID`   | INT    |  primary key = True    |
 > | `title` | VARCHAR(100)  | nullable = False  |
 > | `description` | TEXT  | nullable = False  |
-> | `reporter` | VARCHAR(45)  | nullable = False, Foreign Key from user |
-> | `assignee` | VARCHAR(45)  | **nullable = True**, Foreign Key from user |
-> | `fixer` | VARCHAR(45)  | **nullable = True,** Foreign Key from user |
+> | `reporter` | VARCHAR(45)  | nullable = False, Foreign Key from UserDB |
+> | `assignee` | VARCHAR(45)  | **nullable = True**, Foreign Key from UserDB |
+> | `fixer` | VARCHAR(45)  | **nullable = True,** Foreign Key from UserDB |
 > | `type` | INT  | nullable = False |
 > | `priority` | INT  | nullable = False |
 > | `status` | INT  | nullable = False |
@@ -123,8 +123,8 @@ Program and Issue Replation table
 > | Column | Attribute | element |
 > | -------   |  ------- |  --------- |
 > | `ID`   | INT    |  primary key = True    |
-> | `projectIDFK`   | INT    |  (multi) primary key = True, Foreign Key from ProjectDB  |
-> | `issueIDFK` | INT  | (multi) primary key = True, Foreign Key from issue|
+> | `projectIDFK`   | INT    | Foreign Key from ProjectDB  |
+> | `issueIDFK` | INT  | Foreign Key from IssueDB|
 
 ---
 #### User
@@ -140,9 +140,9 @@ Program and Issue Replation table
 > | Column | Attribute | element |
 > | -------   |  ------- |  --------- |
 > | `ID`      | int      | Primary Key |
-> | `userID`   | VARCHAR(45)   |  nullable = False, Foreign Key from user|
-> | `projectID` | INT |  nullable = false, Foreign Key from project|
-> | `auth` | INT | (multi) primary key = True, nullable = false |
+> | `userID`   | VARCHAR(45)   |  nullable = False, Foreign Key from UserDB|
+> | `projectID` | INT |  nullable = false, Foreign Key from ProjectDB|
+> | `auth` | INT | nullable = false |
 
 <details>
 <summary>detail of <b> auth </b> </summary>
@@ -175,7 +175,7 @@ Program and Issue Replation table
 > | -------   |  ------- |  --------- |
 > | `ID`   |INT  | primary key = True    |
 > | `text` | TEXT | nullable = false |
-> | `reporterComment` | VARCHAR(45) | nullable = false, Foreign Key from user |
+> | `reporterComment` | VARCHAR(45) | nullable = false, Foreign Key from UserDB |
 > | `createdAt` | TIMESTAMP | nullable = false |
 
 ---
