@@ -97,7 +97,7 @@ java convetion을 지킴 <br>
     </tr>
     <tr>
       <td>1</td>
-      <td>In progress (진행중)</td>
+      <td>assigned (진행중)</td>
     </tr>
     <tr>
       <td>2</td>
