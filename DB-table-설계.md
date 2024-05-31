@@ -93,7 +93,7 @@ java convetion을 지킴 <br>
     </tr>
     <tr>
       <td>0</td>
-      <td>open (개설)</td>
+      <td>new(개설)</td>
     </tr>
     <tr>
       <td>1</td>
@@ -101,14 +101,18 @@ java convetion을 지킴 <br>
     </tr>
     <tr>
       <td>2</td>
-      <td>resolved (해결)</td>
+      <td>fixed (고쳐짐)</td>
     </tr>
     <tr>
       <td>3</td>
-      <td>reopened (재오픈)</td>
+      <td>resolved (해결)</td>
     </tr>
     <tr>
       <td>4</td>
+      <td>reopened (재오픈)</td>
+    </tr>
+    <tr>
+      <td>5</td>
       <td>closed (종료)</td>
     </tr>
   </table>
