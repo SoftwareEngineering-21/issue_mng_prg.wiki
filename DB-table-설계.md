@@ -8,7 +8,7 @@ java convetion을 지킴 <br>
 > | `ID`   | INT    |  primary key = True    |
 > | `title` | VARCHAR(100)  | nullable = False |
 > | `description` | TEXT  | nullable = False |
-> | `adminID` | VARCHAR(45)  | nullable = False, Foreign Key from UserDB  |
+> | `adminID` | VARCHAR(8)  | nullable = False, Foreign Key from UserDB  |
 
 ---
 #### Issue
@@ -18,9 +18,9 @@ java convetion을 지킴 <br>
 > | `ID`   | INT    |  primary key = True    |
 > | `title` | VARCHAR(100)  | nullable = False  |
 > | `description` | TEXT  | nullable = False  |
-> | `reporter` | VARCHAR(45)  | nullable = False, Foreign Key from UserDB |
-> | `assignee` | VARCHAR(45)  | **nullable = True**, Foreign Key from UserDB |
-> | `fixer` | VARCHAR(45)  | **nullable = True,** Foreign Key from UserDB |
+> | `reporter` | VARCHAR(8)  | nullable = False, Foreign Key from UserDB |
+> | `assignee` | VARCHAR(8)  | **nullable = True**, Foreign Key from UserDB |
+> | `fixer` | VARCHAR(8)  | **nullable = True,** Foreign Key from UserDB |
 > | `type` | INT  | nullable = False |
 > | `priority` | INT  | nullable = False |
 > | `status` | INT  | nullable = False |
@@ -135,7 +135,7 @@ Program and Issue Replation table
 
 > | Column | Attribute | element |
 > | -------   |  ------- |  --------- |
-> | `ID`   | VARCHAR(45)   |  primary key = True    |
+> | `ID`   | VARCHAR(8)   |  primary key = True    |
 > | `password` | VARCHAR(100)  | nullable = false |
 
 ---
@@ -144,7 +144,7 @@ Program and Issue Replation table
 > | Column | Attribute | element |
 > | -------   |  ------- |  --------- |
 > | `ID`      | int      | Primary Key |
-> | `userID`   | VARCHAR(45)   |  nullable = False, Foreign Key from UserDB|
+> | `userID`   | VARCHAR(8)   |  nullable = False, Foreign Key from UserDB|
 > | `projectID` | INT |  nullable = false, Foreign Key from ProjectDB|
 > | `auth` | INT | nullable = false |
 
@@ -179,7 +179,7 @@ Program and Issue Replation table
 > | -------   |  ------- |  --------- |
 > | `ID`   |INT  | primary key = True    |
 > | `text` | TEXT | nullable = false |
-> | `reporterComment` | VARCHAR(45) | nullable = false, Foreign Key from UserDB |
+> | `reporterComment` | VARCHAR(8) | nullable = false, Foreign Key from UserDB |
 > | `createdAt` | TIMESTAMP | nullable = false |
 
 ---
