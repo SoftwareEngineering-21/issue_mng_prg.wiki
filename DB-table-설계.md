@@ -143,7 +143,7 @@ Program and Issue Replation table
 
 > | Column | Attribute | element |
 > | -------   |  ------- |  --------- |
-> | `ID`      | int      | Primary Key |
+> | `ID`      | int      | Primary Key = True|
 > | `userID`   | VARCHAR(8)   |  nullable = False, Foreign Key from UserDB|
 > | `projectID` | INT |  nullable = false, Foreign Key from ProjectDB|
 > | `auth` | INT | nullable = false |
@@ -189,5 +189,5 @@ Issue and Comment relation
 > | Column | Attribute | element |
 > | -------   |  ------- |  --------- |
 > | `ID`        | INT    | primary key = True |
-> | `issueID`   | INT    |  Foreign Key from issue  |
-> | `commentID` | INT  | Foreign Key from Comment |
+> | `issueID`   | INT    |  Foreign Key from IssueDB  |
+> | `commentID` | INT  | Foreign Key from CommentDB |
